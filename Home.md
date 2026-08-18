@@ -16,10 +16,11 @@ Sets of tunes commonly played on Tuesday nights
 - Blackthorn Stick / Ten penny bit / Rakes of Kildare
 - Tumbledown / Banish Misfortune / Hardiman the Fiddler
 - Maudabawn Chapel / My Love is in America / The Curlew
-- The Tarbolon / The Sailor's Bonnet / The Longford Collector
+- The Tarbolton / The Sailor's Bonnet / The Longford Collector
 - Maid of Mount Kisco / Bag of Spuds / Sligo Creek
 - Cutting Bracken / Brenda Stubbert's
 - Golden Keyboard / Green Gates / Golden Stud
+- The Crock of Gold / The Otter's Holt / The Merry Blacksmith
 
 
 ## Other common tunes
