@@ -2,7 +2,7 @@
 
 _Jiggery Pokerwork / Marche des eleves / Horizonto_
 
-![Horizonto.svg](imgs/Horizonto.svg)
+![Horizonto.svg](sets/imgs/Horizonto.svg)
 
 <details>
 <summary>abc notation</summary>

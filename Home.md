@@ -9,8 +9,8 @@ https://raw.githubusercontent.com/rmorgan105/siamsa-seisiun/v0.0.2/builds/siamsa
 Sets of tunes commonly played on Tuesday nights
 
 - The SwallowTails jig / Road to Lisdoonvarna / The Butterfly
-- [Kerfunten Jig / Killavel Jig / Billy O'Rourke is the Buachill](sets/BillyORourke)
-- [Jiggery Pokerwork / Marche des eleves / Horizonto](sets/Horizonto)
+- [Kerfunten Jig / Killavel Jig / Billy O'Rourke is the Buachill](BillyORourke)
+- [Jiggery Pokerwork / Marche des eleves / Horizonto](Horizonto)
 - Duke of Wellington's Advance / Dusty Windowsills / Athol Highlanders
 - My Darling Asleep / Donegal Lass / The Coming of Spring
 - Around the Fairy Fort / Spootiskerry 
