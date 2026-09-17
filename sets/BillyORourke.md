@@ -2,7 +2,7 @@
 
 _Kerfunten Jig / Killavel Jig / Billy O'Rourke is the Buachill_
 
-![BillyORourke.svg](../imgs/BillyORourke.svg)
+![BillyORourke.svg](imgs/BillyORourke.svg)
 
 ## Links
 
