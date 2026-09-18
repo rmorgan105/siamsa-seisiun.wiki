@@ -11,13 +11,14 @@ Sets of tunes commonly played on Tuesday nights
 - The SwallowTails jig / Road to Lisdoonvarna / The Butterfly
 - [Kerfunten Jig / Killavel Jig / Billy O'Rourke is the Buachill](BillyORourke)
 - [Jiggery Pokerwork / Marche des eleves / Horizonto](Horizonto)
+- [Knocknagoshel / Maid of Ardagh / Sweeney's](YansPolkas)
+- [My Darling Asleep / Donegal Lass / Coming of Spring](ComingOfSpring)
+- [The Tarbolton / The Longford Collector / The Sailor's Bonnet](Tarbolton)
 - Duke of Wellington's Advance / Dusty Windowsills / Athol Highlanders
-- My Darling Asleep / Donegal Lass / The Coming of Spring
 - Around the Fairy Fort / Spootiskerry 
 - Blackthorn Stick / Ten penny bit / Rakes of Kildare
 - Tumbledown / Banish Misfortune / Hardiman the Fiddler
 - Maudabawn Chapel / My Love is in America / The Curlew
-- The Tarbolton / The Sailor's Bonnet / The Longford Collector
 - Maid of Mount Kisco / Bag of Spuds / Sligo Creek
 - Cutting Bracken / Brenda Stubbert's
 - Golden Keyboard / Green Gates / Golden Stud

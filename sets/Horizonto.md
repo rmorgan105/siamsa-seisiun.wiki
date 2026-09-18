@@ -8,6 +8,10 @@ _Jiggery Pokerwork / Marche des eleves / Horizonto_
 <summary>abc notation</summary>
 
 ```aiignore
+%%abc-charset utf-8
+
+%%abc-charset utf-8
+
 X:1
 T: Jiggery Pokerwork
 C: John Spiers
@@ -53,7 +57,12 @@ e2d2cB | ^A3 ABc | d2e2=f2 | f3 fef|
 g2a2g2 | c3 cde | f2g2f2 | B3 Bcd|
 e2d2cB | ^A3 ABc| d2 B2 A2 | .B3 z3 |]
 
+
+
+
+
 ```
+
 </details>
 
 ## Links
