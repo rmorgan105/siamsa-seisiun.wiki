@@ -14,11 +14,11 @@ Sets of tunes commonly played on Tuesday nights
 - [Knocknagoshel / Maid of Ardagh / Sweeney's](YansPolkas)
 - [My Darling Asleep / Donegal Lass / Coming of Spring](ComingOfSpring)
 - [The Tarbolton / The Longford Collector / The Sailor's Bonnet](Tarbolton)
+- [Around The Fairy Fort / Spootiskerry](AroundTheFairyFort)
+- [Maudabawn Chapel / My Love is in America / The Curlew](TheCurlew)
 - Duke of Wellington's Advance / Dusty Windowsills / Athol Highlanders
-- Around the Fairy Fort / Spootiskerry 
 - Blackthorn Stick / Ten penny bit / Rakes of Kildare
 - Tumbledown / Banish Misfortune / Hardiman the Fiddler
-- Maudabawn Chapel / My Love is in America / The Curlew
 - Maid of Mount Kisco / Bag of Spuds / Sligo Creek
 - Cutting Bracken / Brenda Stubbert's
 - Golden Keyboard / Green Gates / Golden Stud
